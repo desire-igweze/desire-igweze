@@ -3,7 +3,7 @@
 🎓 Physics graduate (Distinction)
 Aspiring Computational Physicist | Applied Mathematics | Data Analysis
 
-Focused on **Data Analytics, Fraud Detection & Investigation, and Humanitarian / M&E Data** alongside scientific modeling.
+Focused on Data Analytics, Fraud Detection & Investigation, and Humanitarian / M&E Data alongside scientific modeling.
 
 ---
 
@@ -19,18 +19,18 @@ Focused on **Data Analytics, Fraud Detection & Investigation, and Humanitarian /
 ## 💻 Projects
 
 ### Data Analytics & SQL
-- **SQL Student Performance Analysis**
+- 🔹 SQL Student Performance Analysis
   - Link: https://github.com/desire-igweze/sql-student-performance-analysis
-- **Credit Card Fraud Detection** *(In Progress)*
+- 🔹 Credit Card Fraud Detection (In Progress)
   - Data cleaning, anomaly detection, pattern analysis, and investigation report using a public Kaggle dataset.
 
 ### Scientific & Statistical Modeling
-- **Numerical Simulation of a Damped Harmonic Oscillator**
+- 🔹 Numerical Simulation of a Damped Harmonic Oscillator
   - Modeled physical system using differential equations. 
   - Implemented numerical solution (Euler method) and visualized system behavior.
   - Link: https://github.com/desire-igweze/damped-harmonic-oscillator-simulation
 
-- **Statistical Analysis of Temperature Variation**
+- 🔹 Statistical Analysis of Temperature Variation
   - Simulated real-world time-series data.
   - Performed statistical analysis and visualization using applied physics + data techniques.
   - Link: https://github.com/desire-igweze/temperature-data-analysis-physics
@@ -38,8 +38,8 @@ Focused on **Data Analytics, Fraud Detection & Investigation, and Humanitarian /
 ---
 
 ## 🛠️ Skills
-- **Data Analytics:** Python (NumPy, Matplotlib), Microsoft Excel, SQL, Data Cleaning & Visualization *(expanding through NITDA-DBI Data Analytics Essentials)*
-- **Analytical & Research:** Mathematical Modeling, Scientific Research, Statistical Analysis
+- Data Analytics: Python (NumPy, Matplotlib), Microsoft Excel, SQL, Data Cleaning & Visualization (expanding through NITDA-DBI Data Analytics Essentials)
+- Analytical & Research: Mathematical Modeling, Scientific Research, Statistical Analysis
 
 ---
 
