@@ -1,48 +1,46 @@
-# Hi, I'm Desire Igweze
+# 👋 Hi, I'm Desire Igweze
 
-Physics graduate (Distinction)[span_5](start_span)[span_5](end_span)
-Aspiring Computational Physicist | Applied Mathematics | Data Analysis[span_6](start_span)[span_6](end_span)
-
-Focused on **Data Analytics, Fraud Detection & Investigation, and Humanitarian / M&E Data** alongside scientific modeling.
+🎓 Physics graduate (HND – Distinction)  
+📊 Aspiring Computational Physicist | Applied Mathematics | Data Analysis  
 
 ---
 
-## Focus & Research Interests
-- Data Analysis & Visualization (Excel, SQL, Python, Tableau)
-- Fraud Detection & Anomaly Analysis
-- Humanitarian / Emergency Services & M&E Data
-- Mathematical Physics & Dynamical Systems[span_7](start_span)[span_7](end_span)
-- Computational Modeling[span_8](start_span)[span_8](end_span)
+## 🔬 Research Interests
+- Mathematical Physics  
+- Dynamical Systems  
+- Computational Modeling  
+- Data Analysis  
 
 ---
 
-## Projects
+## 💻 Projects
 
-### Data Analytics & SQL
-- **SQL Student Performance Analysis**
-  - Link: https://github.com/desire-igweze/sql-student-performance-analysis[span_9](start_span)[span_9](end_span)
-- **Credit Card Fraud Detection** *(In Progress)*
-  - Data cleaning, anomaly detection, pattern analysis, and investigation report using a public Kaggle dataset[span_10](start_span)[span_10](end_span).
+### 🔹 Numerical Simulation of a Damped Harmonic Oscillator
+- Modeled physical system using differential equations  
+- Implemented numerical solution (Euler method)  
+- Visualized system behavior  
 
-### Scientific & Statistical Modeling
-- **Numerical Simulation of a Damped Harmonic Oscillator**[span_11](start_span)[span_11](end_span)
-  - Modeled physical system using differential equations[span_12](start_span)[span_12](end_span).
-  - Implemented numerical solution (Euler method) and visualized system behavior[span_13](start_span)[span_13](end_span).
-  - Link: https://github.com/desire-igweze/damped-harmonic-oscillator-simulation[span_14](start_span)[span_14](end_span)
-
-- **Statistical Analysis of Temperature Variation**[span_15](start_span)[span_15](end_span)
-  - Simulated real-world time-series data[span_16](start_span)[span_16](end_span).
-  - Performed statistical analysis and visualization using applied physics + data techniques[span_17](start_span)[span_17](end_span).
-  - Link: https://github.com/desire-igweze/temperature-data-analysis-physics[span_18](start_span)[span_18](end_span)
+👉 https://github.com/desire-igweze/damped-harmonic-oscillator-simulation  
 
 ---
 
-## Skills
-- **Data Analytics:** Python (NumPy, Matplotlib), Microsoft Excel, SQL, Data Cleaning & Visualization *(expanding through NITDA-DBI Data Analytics Essentials)*[span_19](start_span)[span_19](end_span)[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)
-- **Analytical & Research:** Mathematical Modeling, Scientific Research, Statistical Analysis[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)
+### 🔹 Statistical Analysis of Temperature Variation
+- Simulated real-world time-series data  
+- Performed statistical analysis and visualization  
+- Applied physics + data techniques  
+
+👉 https://github.com/desire-igweze/temperature-data-analysis-physics  
 
 ---
 
-## Contact
-- Email: desireigweze@gmail.com[span_24](start_span)[span_24](end_span)
-- LinkedIn: https://linkedin.com/in/desireigweze[span_25](start_span)[span_25](end_span)
+## 🛠️ Skills
+- Python (NumPy, Matplotlib)  
+- Mathematical Modeling  
+- Data Analysis  
+- Scientific Research  
+
+---
+
+## 📫 Contact
+📧 desireigweze@gmail.com  
+🔗 LinkedIn: https://linkedin.com/in/desireigweze
