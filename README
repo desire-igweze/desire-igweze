@@ -1,46 +1,48 @@
-# 👋 Hi, I'm Desire Igweze
+# Hi, I'm Desire Igweze
 
-🎓 Physics graduate (HND – Distinction)  
-📊 Aspiring Computational Physicist | Applied Mathematics | Data Analysis  
+Physics graduate (Distinction)
+Aspiring Computational Physicist | Applied Mathematics | Data Analysis
 
----
-
-## 🔬 Research Interests
-- Mathematical Physics  
-- Dynamical Systems  
-- Computational Modeling  
-- Data Analysis  
+Focused on **Data Analytics, Fraud Detection & Investigation, and Humanitarian / M&E Data** alongside scientific modeling.
 
 ---
 
-## 💻 Projects
-
-### 🔹 Numerical Simulation of a Damped Harmonic Oscillator
-- Modeled physical system using differential equations  
-- Implemented numerical solution (Euler method)  
-- Visualized system behavior  
-
-👉 https://github.com/desire-igweze/damped-harmonic-oscillator-simulation  
+## Focus & Research Interests
+- Data Analysis & Visualization (Excel, SQL, Python, Tableau)
+- Fraud Detection & Anomaly Analysis
+- Humanitarian / Emergency Services & M&E Data
+- Mathematical Physics & Dynamical Systems
+- Computational Modeling
 
 ---
 
-### 🔹 Statistical Analysis of Temperature Variation
-- Simulated real-world time-series data  
-- Performed statistical analysis and visualization  
-- Applied physics + data techniques  
+## Projects
 
-👉 https://github.com/desire-igweze/temperature-data-analysis-physics  
+### Data Analytics & SQL
+- **SQL Student Performance Analysis**
+  - Link: https://github.com/desire-igweze/sql-student-performance-analysis
+- **Credit Card Fraud Detection** *(In Progress)*
+  - Data cleaning, anomaly detection, pattern analysis, and investigation report using a public Kaggle dataset.
+
+### Scientific & Statistical Modeling
+- **Numerical Simulation of a Damped Harmonic Oscillator**
+  - Modeled physical system using differential equations. 
+  - Implemented numerical solution (Euler method) and visualized system behavior.
+  - Link: https://github.com/desire-igweze/damped-harmonic-oscillator-simulation
+
+- **Statistical Analysis of Temperature Variation**
+  - Simulated real-world time-series data.
+  - Performed statistical analysis and visualization using applied physics + data techniques.
+  - Link: https://github.com/desire-igweze/temperature-data-analysis-physics
 
 ---
 
-## 🛠️ Skills
-- Python (NumPy, Matplotlib)  
-- Mathematical Modeling  
-- Data Analysis  
-- Scientific Research  
+## Skills
+- **Data Analytics:** Python (NumPy, Matplotlib), Microsoft Excel, SQL, Data Cleaning & Visualization *(expanding through NITDA-DBI Data Analytics Essentials)*
+- **Analytical & Research:** Mathematical Modeling, Scientific Research, Statistical Analysis
 
 ---
 
-## 📫 Contact
-📧 desireigweze@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/desireigweze
+## Contact
+- Email: desireigweze@gmail.com
+- LinkedIn: https://linkedin.com/in/desireigweze
