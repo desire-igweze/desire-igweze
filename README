@@ -2,60 +2,75 @@
 
 Data Analyst | Physics Graduate
 
-I apply mathematical and statistical modeling to data analysis, fraud detection, anomaly investigation, and humanitarian and Monitoring & Evaluation (M&E) data.
-
 With a background in Physics, I bring quantitative reasoning, scientific problem-solving, and analytical thinking to real-world data challenges.
 
-My work combines data analytics, statistical analysis, and computational modeling to uncover patterns, generate insights, and support evidence-based decision-making.
-
-Technical tools: SQL | Excel | Python | NumPy | Matplotlib
+My work combines data analytics, statistical analysis, monitoring & evaluation, and computational modeling to uncover patterns, generate insights, and support evidence-based decision-making.
 
 ---
 
-🔬 Areas of Interest
+🔍 Areas of Interest
 
-- Data Analysis & Visualization
-- Fraud Detection & Anomaly Analysis
-- Humanitarian & M&E Data Analytics
-- Mathematical & Statistical Modeling
-- Computational Physics & Dynamical Systems
+- Data Analytics & Visualisation: Cleaning, EDA, statistical analysis, and reporting
+- Monitoring & Evaluation (M&E): Humanitarian and development data insights
+- Scientific Computing: Computational physics, numerical modelling, and experimental data analysis
 
 ---
 
-📊 Projects
+🛠️ Technical Skills
 
-Data Analytics & SQL
+- Data Analytics & Programming: Python (Pandas, NumPy, Matplotlib, SciPy), SQL, Microsoft Excel
+- Analytical Methods: Data Cleaning & Validation, Exploratory Data Analysis (EDA), Statistical Analysis, Data Visualisation, Reporting & Interpretation
+- M&E & Development Data: Monitoring & Evaluation, Humanitarian Data Analysis, Community Needs Assessment, Data Quality Assurance
+- Scientific Computing: Mathematical Modelling, Numerical Simulation, Experimental Data Analysis, Model Evaluation & Validation
+
+---
+
+📊 Data Analytics Projects
+
+- 🔹 Credit Card Fraud Detection and Analysis (In Progress)
+   - Investigating transaction patterns, identifying suspicious activities, and exploring fraud-related risk indicators using data-driven methods.
+   - Tools: Python, Pandas, NumPy, Matplotlib
+
+- 🔹 Nigerian Humanitarian Needs Assessment (In Progress)
+   - Examining humanitarian and community development indicators to uncover patterns in reported needs and support M&E decision-making.
+   - Tools: Excel, SQL, Python, Data Visualisation
 
 - 🔹 SQL Student Performance Analysis
-  - Link: https://github.com/desire-igweze/sql-student-performance-analysis
-  
-- 🔹 Credit Card Fraud Detection (In Progress)
-  - Data cleaning, anomaly detection, pattern analysis, and investigation report using a public Kaggle dataset. 
+   - Exploratory analysis examining factors associated with student academic performance using structured SQL queries, statistical analysis, and visualisation.
+   - Tools: SQL, Python, Pandas, Matplotlib
+   - Link: https://github.com/desire-igweze/sql-student-performance-analysis
 
-Scientific & Statistical Modeling
-
-- 🔹 Numerical Simulation of a Damped Harmonic Oscillator
-  - Modeled physical system using differential equations. 
-  - Implemented numerical solution (Euler method) and visualized system behavior.
-  - Link: https://github.com/desire-igweze/damped-harmonic-oscillator-simulation
-  
 - 🔹 Statistical Analysis of Temperature Variation
-  - Simulated real-world time-series data.
-  - Performed statistical analysis and visualization using applied physics + data techniques.
-  - Link: https://github.com/desire-igweze/temperature-data-analysis-physics
+   - Investigating temperature data trends, variability, and statistical relationships using applied physics and time-series analysis techniques.
+   - Tools: Python, NumPy, Pandas, Matplotlib
+   - Link: https://github.com/desire-igweze/temperature-data-analysis-physics
 
 ---
 
-🛠️ Technical & Analytical Skills
+⚛️ Computational Physics & Scientific Computing
 
-- Data Analytics: SQL, Excel, Python
-- Python Libraries: NumPy, Matplotlib
-- Analytical Skills: Data Cleaning, Statistical Analysis, Data Visualization
-- Research Skills: Mathematical Modeling, Scientific Research, Numerical Simulation
+- 🔹 Computational Modelling & Experimental Data Analysis of PbI₂ Thin-Film Growth (In Progress)
+   - Scientific computing project inspired by my published experimental research on SILAR-deposited lead iodide (PbI₂) thin films—exploring thin-film growth modelling, linear/nonlinear numerical models, optical and electrical property analysis, and residual analysis.
+   - Publication: Results of SILAR Cycles Variation on the Optical, Structural and Electrical Properties of Lead Iodide Thin Films (2021) — https://doi.org/10.31058/j.ap.2021.43003
+   - Tools: Python, NumPy, Pandas, SciPy, Matplotlib
+
+- 🔹 Numerical Simulation of a Damped Harmonic Oscillator
+   - Modeled physical system dynamics using differential equations, implemented numerical solutions (Euler method), and visualized system behavior.
+   - Tools: Python, NumPy, Matplotlib
+   - Link: https://github.com/desire-igweze/damped-harmonic-oscillator-simulation
+
+---
+
+🔬 Research Interests
+
+- Computational Condensed Matter Physics
+- Computational Materials Science
+- Numerical Modelling & Simulation
+- Data-Driven Scientific Research
 
 ---
 
 📫 Contact
 
 - 📧 Email: desireigweze@gmail.com
-- 🔗 LinkedIn: https://linkedin.com/in/desireigweze
+- 🔗 LinkedIn: https://linkedin.com/in/desireigweze 
